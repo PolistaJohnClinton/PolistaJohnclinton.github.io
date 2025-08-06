@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call of Duty: Mobile Hub</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #0d1a26;
+            color: white;
+        }
+        
+        .navbar {
+            background-color: #1a2a3a;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .navbar a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                        url('https://example.com/codm-bg.jpg');
+            height: 60vh;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .download-btn {
+            background: #e62429;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+        
+        .download-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .guide-section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .tip-box {
+            background: #1a2a3a;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-left: 4px solid #e62429;
+            border-radius: 4px;
+        }
+        
+        .mode-tips {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        footer {
+            background: #1a2a3a;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#modes">Modes</a>
+        <a href="#guide">Guide</a>
+        <a href="#download">Download</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>CALL OF DUTY: MOBILE</h1>
+        <a href="https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter" 
+           class="download-btn" 
+           target="_blank">
+            DOWNLOAD FREE
+        </a>
+    </section>
+
+    <section id="guide" class="guide-section">
+        <h2>Gameplay Basics & Tips</h2>
+        
+        <div class="tip-box">
+            <h3>Essential Controls</h3>
+            <ul>
+                <li>Left virtual joystick: Movement</li>
+                <li>Right screen area: Camera control</li>
+                <li>Fire button: Automatic shooting when aimed</li>
+                <li>Slide/Jump buttons: Advanced movement</li>
+                <li>Grenade button: Throw equipment</li>
+            </ul>
+        </div>
+
+        <div class="mode-tips">
+            <div>
+                <h3>Multiplayer Strategies</h3>
+                <div class="tip-box">
+                    <h4>Map Control</h4>
+                    <p>• Learn 3 main routes on each map<br>
+                    • Control high ground positions<br>
+                    • Watch flanking routes</p>
+                </div>
+                <div class="tip-box">
+                    <h4>Loadout Tips</h4>
+                    <p>• Create different classes for:<br>
+                    - Close quarters (SMG/shotgun)<br>
+                    - Long range (sniper/AR)<br>
+                    - Objective play (LMG/explosives)</p>
+                </div>
+            </div>
+
+            <div>
+                <h3>Battle Royale Survival</h3>
+                <div class="tip-box">
+                    <h4>Early Game</h4>
+                    <p>• Land near named locations' edges<br>
+                    • Loot quickly (90-second rule)<br>
+                    • Secure vehicle for rotation</p>
+                </div>
+                <div class="tip-box">
+                    <h4>End Game</h4>
+                    <p>• Always stay in cover<br>
+                    • Track enemy positions on minimap<br>
+                    • Save cluster grenades for final circle</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-box" style="background: #2a1a2a; border-color: #9e2a2a;">
+            <h3>Advanced Techniques</h3>
+            <ul>
+                <li>Quick Scope: Aim + Fire simultaneously</li>
+                <li>Drop Shot: Prone while firing</li>
+                <li>Strafing: Move left/right during gunfights</li>
+                <li>Prefire: Shoot before peeking common spots</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>⚠️ Unofficial fan site. Not affiliated with Activision. <br>
+        Call of Duty® and © 2023 Activision Publishing, Inc.</p>
+    </footer>
+</body>
+</html>
+
